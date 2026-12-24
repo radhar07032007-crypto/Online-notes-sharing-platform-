@@ -102,17 +102,40 @@ CREATE TABLE contact_messages (
 ) ENGINE=InnoDB;
 
 INSERT INTO subjects (subject_name) VALUES
-    ('Computer Fundamentals'),
-    ('Programming in C'),
-    ('Database Management Systems'),
-    ('Web Development'),
-    ('Software Engineering');
+
+
+
+('Mathematics '),
+('Data Structures and Algorithms'),
+('PHP and MySQL'),
+('Digital Marketing'),
+('Fundamental of DataScience'),
+('C shrp .net programming',)
+('Operating Systems'),
+('Database Management Systems'),
+('Computer Networks'),
+('Software Engineering'),
+('Web Technologies'),
+('Artificial Intelligence'),
+('Cloud Computing'),
+('Digital computer organization'),
+('Computer Graphics'),
+('Design and Analysis of Algorithms'),
+
+('Mathematical and statistical computing'),
+('Environmental Studies');
+('Java Programming'),
+('Python Programming'),
+
+('Object Oriented Programming with C++'),
+
+('Cloud Computing');
+
 
 INSERT INTO courses (course_name) VALUES
-    ('BCA'),
-    ('BSc Computer Science'),
-    ('BCom'),
-    ('BBA');
+    ('BCA I'),
+    ('BCA II'),
+    ('BCA III');
 
 INSERT INTO users (full_name, email, password_hash, role, status)
 VALUES (
